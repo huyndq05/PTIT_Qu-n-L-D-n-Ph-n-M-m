@@ -1,2 +1,2 @@
-# PTIT_Qu-n-L-D-n-Ph-n-M-m
+# PTIT - Quản Lý Dự Án Phần Mềm
 Môn học QLDAPM PTIT
